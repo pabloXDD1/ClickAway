@@ -1,0 +1,46 @@
+*{
+  font-family: Helvetica;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  background: rgb(15,15,15);
+  color: rgb(200,200,200);
+}
+
+header{
+  padding: 10px;
+  background: blue;
+  text-align: center;
+  font-size: 30px
+}
+
+main{
+  width: 480px;
+  height: 854px;
+}
+
+textarea{
+  color: rgb(200,200,200);
+  display: flex;
+  background: rgb(20,20,20);
+  border: 2px rgb(25,25,25) solid;
+  border-radius: 5px;
+  width: 70%;
+  min-width: 70%;
+  max-width: 70%;
+  height: 70px;
+  min-height: 70px;
+  max-height: 70px;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+  transform: translate(22%,300%);
+  margin:
+}
+
+textarea:checked{
+  border: 2px rgb(22, 22, 22) solid;
+}
+
